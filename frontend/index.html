@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Hotel Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Hotel Assistant</h1>
+            <p>Speak to search across top booking sites</p>
+        </header>
+
+        <section class="agent-container">
+            <button class="mic-btn" id="micBtn" aria-label="Toggle Microphone">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                    <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                </svg>
+            </button>
+            <div class="status-text" id="statusText">Click the mic to start</div>
+            
+            <div class="chat-transcript" id="chatTranscript">
+                <!-- Chat bubbles will appear here -->
+            </div>
+        </section>
+
+        <div class="loader-container" id="loader">
+            <div class="spinner"></div>
+            <p>Searching the internet for the best options...</p>
+        </div>
+
+        <section class="results-section">
+            <div class="results-header" id="resultsHeader">
+                <h2>Top Results</h2>
+                <select class="sort-select" id="sortSelect">
+                    <option value="rating">Sort by Rating</option>
+                    <option value="price">Sort by Price</option>
+                    <option value="distance">Sort by Distance</option>
+                </select>
+            </div>
+            
+            <div class="results-grid" id="resultsGrid">
+                <!-- Cards will be injected here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
